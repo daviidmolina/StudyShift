@@ -109,6 +109,15 @@ form input[type="color"] {
   cursor: pointer;
 }
 
+form input[type="date"] {
+  width: 100%;
+  padding: .7rem;
+  border: 1px solid var(--borde);
+  border-radius: .5rem;
+  font-size: 1rem;
+  margin-bottom: .8rem;
+}
+
 form button[type="submit"] {
   width: 100%;
   padding: .8rem;
@@ -221,3 +230,127 @@ form button[type="submit"]:hover {
     font-size: .8rem;
   }
 }
+
+/* ---- Select elements ---- */
+
+form select {
+  width: 100%;
+  padding: .7rem;
+  border: 1px solid var(--borde);
+  border-radius: .5rem;
+  font-size: 1rem;
+  margin-bottom: .8rem;
+  background: var(--blanco);
+}
+
+/* ---- Form tiempo ---- */
+
+.form-tiempo {
+  display: flex;
+  gap: .5rem;
+  margin-bottom: .8rem;
+}
+
+.form-tiempo label {
+  display: block;
+  font-weight: 600;
+  font-size: .9rem;
+  margin-bottom: .3rem;
+}
+
+.form-tiempo input {
+  flex: 1;
+  padding: .7rem;
+  border: 1px solid var(--borde);
+  border-radius: .5rem;
+  font-size: 1rem;
+}
+
+/* ---- Aviso sin asignaturas ---- */
+
+.aviso {
+  display: none;
+  align-items: center;
+  gap: .8rem;
+  background: var(--azul-claro);
+  border: 1px solid var(--azul);
+  border-radius: .6rem;
+  padding: .8rem 1rem;
+  margin-bottom: 1.5rem;
+  font-size: .9rem;
+}
+
+.aviso button {
+  font: inherit;
+  font-size: .85rem;
+  padding: .4rem .7rem;
+  border: 1px solid var(--azul);
+  border-radius: .4rem;
+  background: var(--azul);
+  color: var(--blanco);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* ---- Lista de actividades ---- */
+
+.actividad-item .etiqueta-asignatura {
+  display: inline-block;
+  padding: .15rem .5rem;
+  border-radius: .3rem;
+  color: #1f2937;
+  background: #eef2f7;
+  font-size: .8rem;
+  font-weight: 600;
+  flex-shrink: 0;
+  margin: 0 .4rem;
+  word-break: break-word;
+}
+
+.actividad-item {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: .6rem;
+  padding: .8rem 1rem;
+  margin-bottom: .5rem;
+  flex-wrap: wrap;
+  font-size: .85rem;
+}
+
+.actividad-item .muestra-color {
+  width: .8rem;
+  height: .8rem;
+  flex-shrink: 0;
+}
+
+.actividad-item span {
+  flex-shrink: 0;
+}
+
+.actividad-item span:first-child {
+  flex: 1 1 auto;
+  font-weight: 500;
+  min-width: 0;
+}
+
+.actividad-item .botones-lista {
+  margin-left: auto;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 400px) {
+  .actividad-item {
+    font-size: .8rem;
+    padding: .6rem .8rem;
+    gap: .3rem;
+  }
+
+  .actividad-item .botones-lista button {
+    padding: .4rem .4rem;
+    font-size: .75rem;
+  }
+}
+

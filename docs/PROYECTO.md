@@ -100,7 +100,8 @@ No venían en el documento de visión ni en el backlog. Se pueden cambiar.
 | `index.html` | La página |
 | `css/estilos.css` | El aspecto |
 | `js/datos.js` | Guardar, cargar y validar. No toca la pantalla |
-| `js/app.js` | Pintar la pantalla y responder a los botones |
+| `js/app.js` | El menú y la pantalla de asignaturas |
+| `js/actividades.js` | La pantalla de actividades |
 | `pruebas.html`, `js/pruebas.js` | Pruebas de `datos.js`. No se modifican |
 
 ### Datos

@@ -16,6 +16,12 @@ function cambiarPagina(nombre) {
 
   document.getElementById(nombre).classList.add("visible");
   document.querySelector('nav button[data-pagina="' + nombre + '"]').classList.add("activo");
+
+  if (nombre === "actividades") {
+    cargarDesplegableAsignaturas();
+    mostrarAvisoSinAsignaturas();
+    mostrarActividades();limpiarFormulario();
+  }
 }
 
 // ---- Gestión de asignaturas ----

@@ -59,6 +59,7 @@ const TIPOS_VALIDOS = ["AP", "AEV", "Examen", "Webinar", "Otro"];
 const IMPORTANCIAS_VALIDAS = ["Alta", "Media", "Baja"];
 
 function validarFecha(fecha) {
+  if (fecha === "") return "Elige una fecha de entrega.";
   if (typeof fecha !== "string" || fecha.length !== 10) return "La fecha no tiene el formato AAAA-MM-DD.";
   const parte = /^(\d{4})-(\d{2})-(\d{2})$/.exec(fecha);
   if (!parte) return "La fecha no tiene el formato AAAA-MM-DD.";

@@ -22,7 +22,62 @@
     </section>
 
     <section id="actividades" class="pagina">
-      <p>Próximamente</p>
+      <h2>Gestionar actividades</h2>
+
+      <form id="form-actividades">
+        <label for="nombre-actividad">Nombre</label>
+        <input type="text" id="nombre-actividad" placeholder="Ej: AP4" autocomplete="off">
+
+        <label for="asignatura">Asignatura</label>
+        <select id="asignatura">
+          <option value="">-- Selecciona --</option>
+        </select>
+
+        <label for="fecha-entrega">Fecha de entrega</label>
+        <input type="date" id="fecha-entrega">
+
+        <label for="tipo">Tipo</label>
+        <select id="tipo">
+          <option value="AP">AP</option>
+          <option value="AEV">AEV</option>
+          <option value="Examen">Examen</option>
+          <option value="Webinar">Webinar</option>
+          <option value="Otro">Otro</option>
+        </select>
+
+        <label for="importancia">Importancia</label>
+        <select id="importancia">
+          <option value="Alta">Alta</option>
+          <option value="Media" selected>Media</option>
+          <option value="Baja">Baja</option>
+        </select>
+
+        <div class="form-tiempo">
+          <label for="horas">Horas</label>
+          <input type="number" id="horas" min="0" max="99" placeholder="0">
+          <label for="minutos">Minutos</label>
+          <input type="number" id="minutos" min="0" max="59" placeholder="0">
+        </div>
+
+        <label for="progreso">Progreso</label>
+        <select id="progreso">
+          <option value="0">0%</option>
+          <option value="25">25%</option>
+          <option value="50">50%</option>
+          <option value="75">75%</option>
+          <option value="100">100%</option>
+        </select>
+
+        <div id="error-actividad" class="error" aria-live="polite"></div>
+        <button type="submit">Añadir actividad</button>
+      </form>
+
+      <div id="aviso-sin-asignaturas" class="aviso">
+        <span>No hay asignaturas. Añade al menos una para crear actividades.</span>
+        <button type="button" id="btn-ir-asignaturas">Ir a Asignaturas</button>
+      </div>
+
+      <ul id="lista-actividades"></ul>
     </section>
 
     <section id="asignaturas" class="pagina">
@@ -43,5 +98,6 @@
 
   <script src="js/datos.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/actividades.js"></script>
 </body>
 </html>
