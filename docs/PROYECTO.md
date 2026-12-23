@@ -54,6 +54,19 @@ MyStudyLife centraliza la vida académica, Planea genera calendarios para la UNE
 
 **Primera versión:** PB-01, PB-02 y PB-03. **Después:** PB-04.
 
+### Ideas añadidas el 23/12/2026
+
+No están en el backlog original. Se harán después de la primera versión.
+
+| ID | Nombre | Qué hace |
+|---|---|---|
+| PB-15 | Importar entregas del campus | Leer el archivo `.ics` que exporta el calendario del campus y crear las actividades, sin duplicarlas |
+| PB-16 | Avisos a mano | Pegar el texto de un correo de un profesor y asociarlo a una asignatura o actividad |
+| PB-17 | Avisos con IA local | Un modelo en el propio PC propone asignatura, fecha y qué ha cambiado. No se guarda nada sin que el usuario lo confirme |
+| PB-18 | Avisos automáticos | Leer los avisos del centro que llegan por correo. Necesita servidor y permisos |
+
+Los correos y calendarios reales no se guardan nunca en esta carpeta. Para pruebas y capturas se usan datos inventados.
+
 ## Definición de Hecho
 
 1. Hace lo que indica su elemento del backlog.
