@@ -1,0 +1,223 @@
+/* ---- Variables ---- */
+:root {
+  --azul: #2563eb;
+  --azul-claro: #dbeafe;
+  --rojo: #dc2626;
+  --gris: #6b7280;
+  --fondo: #f8f9fa;
+  --blanco: #ffffff;
+  --borde: #e5e7eb;
+  --fuente: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ---- Base ---- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--fuente);
+  background: var(--fondo);
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+/* ---- Header y nav ---- */
+header {
+  background: var(--blanco);
+  border-bottom: 1px solid var(--borde);
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 1.4rem;
+  color: var(--azul);
+  margin-bottom: .6rem;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+
+nav button {
+  font: inherit;
+  font-size: 1rem;
+  padding: .5rem 1.2rem;
+  border: 2px solid var(--azul);
+  border-radius: .5rem;
+  background: var(--blanco);
+  color: var(--azul);
+  cursor: pointer;
+  min-width: 5rem;
+  transition: background .15s, color .15s;
+}
+
+nav button:hover,
+nav button.activo {
+  background: var(--azul);
+  color: var(--blanco);
+}
+
+/* ---- Main ---- */
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.pagina { display: none; }
+.pagina.visible { display: block; }
+
+h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+/* ---- Formulario ---- */
+form {
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: .75rem;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+form label {
+  display: block;
+  font-weight: 600;
+  font-size: .9rem;
+  margin-bottom: .3rem;
+}
+
+form input[type="text"] {
+  width: 100%;
+  padding: .7rem;
+  border: 1px solid var(--borde);
+  border-radius: .5rem;
+  font-size: 1rem;
+  margin-bottom: .8rem;
+}
+
+form input[type="color"] {
+  width: 3rem;
+  height: 2.5rem;
+  border: 1px solid var(--borde);
+  border-radius: .5rem;
+  margin-bottom: .8rem;
+  cursor: pointer;
+}
+
+form button[type="submit"] {
+  width: 100%;
+  padding: .8rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: .5rem;
+  background: var(--azul);
+  color: var(--blanco);
+  cursor: pointer;
+}
+
+form button[type="submit"]:hover {
+  opacity: .9;
+}
+
+.error {
+  color: var(--rojo);
+  font-size: .85rem;
+  min-height: 1.2em;
+  margin-bottom: .5rem;
+}
+
+/* ---- Lista de asignaturas ---- */
+#lista-asignaturas {
+  list-style: none;
+}
+
+#lista-asignaturas li {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: .6rem;
+  padding: .8rem 1rem;
+  margin-bottom: .5rem;
+}
+
+.muestra-color {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: .3rem;
+  flex-shrink: 0;
+  border: 1px solid var(--borde);
+}
+
+.nombre-asignatura {
+  flex: 1;
+  font-weight: 500;
+  word-break: break-word;
+}
+
+.botones-lista {
+  display: flex;
+  gap: .4rem;
+  flex-shrink: 0;
+}
+
+.botones-lista button {
+  font: inherit;
+  font-size: .85rem;
+  padding: .4rem .7rem;
+  border: 1px solid var(--borde);
+  border-radius: .4rem;
+  background: var(--blanco);
+  cursor: pointer;
+  transition: background .15s;
+}
+
+.botones-lista button:hover {
+  background: var(--fondo);
+}
+
+.btn-editar { color: var(--azul); }
+
+.btn-eliminar { color: var(--rojo); }
+
+/* ---- Próximamente ---- */
+.pagina p {
+  color: var(--gris);
+  font-size: 1.1rem;
+  text-align: center;
+  margin-top: 3rem;
+}
+
+/* ---- Modo edición ---- */
+.form-editar .form-nombre {
+  flex: 1;
+  padding: .5rem;
+  border: 1px solid var(--borde);
+  border-radius: .4rem;
+  font-size: .9rem;
+  margin-right: .4rem;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 400px) {
+  nav button {
+    padding: .6rem 1rem;
+    font-size: .95rem;
+  }
+
+  main { padding: .8rem; }
+
+  form { padding: .8rem; }
+
+  .botones-lista button {
+    padding: .5rem .5rem;
+    font-size: .8rem;
+  }
+}

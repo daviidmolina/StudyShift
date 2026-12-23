@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudyShift</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>StudyShift</h1>
+    <nav>
+      <button type="button" data-pagina="inicio">Inicio</button>
+      <button type="button" data-pagina="actividades">Actividades</button>
+      <button type="button" data-pagina="asignaturas">Asignaturas</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="pagina">
+      <p>Próximamente</p>
+    </section>
+
+    <section id="actividades" class="pagina">
+      <p>Próximamente</p>
+    </section>
+
+    <section id="asignaturas" class="pagina">
+      <h2>Gestionar asignaturas</h2>
+
+      <form id="form-asignatura">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" placeholder="Ej: Historia" autocomplete="off">
+        <label for="color">Color</label>
+        <input type="color" id="color" value="#2563eb">
+        <div id="error-nombre" class="error" aria-live="polite"></div>
+        <button type="submit">Añadir</button>
+      </form>
+
+      <ul id="lista-asignaturas"></ul>
+    </section>
+  </main>
+
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
