@@ -65,7 +65,7 @@ function mostrarActividades() {
     muestraColor.className = "etiqueta-asignatura";
     const asig = datos.asignaturas.find(function(a) { return a.id === act.asignaturaId; });
     if (asig) {
-      muestraColor.style.background = asig.color;
+      muestraColor.style.borderLeft = "6px solid " + asig.color;
       muestraColor.textContent = asig.nombre;
     }
     li.appendChild(muestraColor);

@@ -340,17 +340,126 @@ form select {
   margin-left: auto;
 }
 
+/* ---- Pendientes ---- */
+
+.tarjeta-resumen {
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: .75rem;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.tarjeta-resumen .minutos-total {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--azul);
+}
+
+.tarjeta-resumen .cantidad-pendientes {
+  font-size: .9rem;
+  color: var(--gris);
+}
+
+.pendiente-item {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: .6rem;
+  padding: .8rem 1rem;
+  margin-bottom: .5rem;
+  flex-wrap: wrap;
+  font-size: .85rem;
+}
+
+.pendiente-nombre {
+  flex: 1 1 auto;
+  font-weight: 600;
+  min-width: 0;
+}
+
+.badge {
+  font-size: .75rem;
+  font-weight: 600;
+  padding: .15rem .5rem;
+  border-radius: .3rem;
+  flex-shrink: 0;
+}
+
+.badge.atrasada {
+  background: var(--rojo);
+  color: var(--blanco);
+}
+
+.badge.hoy {
+  background: #f59e0b;
+  color: var(--blanco);
+}
+
+.btn-terminar {
+  font: inherit;
+  font-size: .8rem;
+  padding: .35rem .7rem;
+  border: 2px solid #22c55e;
+  border-radius: .4rem;
+  background: var(--blanco);
+  color: #22c55e;
+  cursor: pointer;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.btn-terminar:hover {
+  background: #22c55e;
+  color: var(--blanco);
+}
+
+.sin-pendientes {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.sin-pendientes p {
+  color: var(--gris);
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.btn-ir-actividades {
+  font: inherit;
+  font-size: .9rem;
+  padding: .6rem 1.5rem;
+  border: 2px solid var(--azul);
+  border-radius: .5rem;
+  background: var(--azul);
+  color: var(--blanco);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-ir-actividades:hover {
+  opacity: .9;
+}
+
 /* ---- Responsive ---- */
 @media (max-width: 400px) {
-  .actividad-item {
+  .pendiente-item {
     font-size: .8rem;
     padding: .6rem .8rem;
     gap: .3rem;
   }
 
-  .actividad-item .botones-lista button {
+  .pendiente-item .botones-lista button {
     padding: .4rem .4rem;
     font-size: .75rem;
+  }
+
+  .btn-terminar {
+    font-size: .75rem;
+    padding: .3rem .5rem;
   }
 }
 

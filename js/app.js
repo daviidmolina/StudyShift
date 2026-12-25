@@ -1,5 +1,5 @@
 // Estado
-let paginaActual = "asignaturas";
+let paginaActual = "inicio";
 let idEnEdicion = null;
 
 // ---- Navegación ----
@@ -17,7 +17,11 @@ function cambiarPagina(nombre) {
   document.getElementById(nombre).classList.add("visible");
   document.querySelector('nav button[data-pagina="' + nombre + '"]').classList.add("activo");
 
-  if (nombre === "actividades") {
+  if (nombre === "inicio") {
+    mostrarInicio();
+  } else if (nombre === "asignaturas") {
+    mostrarAsignaturas();
+  } else if (nombre === "actividades") {
     cargarDesplegableAsignaturas();
     mostrarAvisoSinAsignaturas();
     mostrarActividades();limpiarFormulario();
@@ -154,7 +158,6 @@ document.getElementById("form-asignatura").addEventListener("submit", function(e
 
 document.addEventListener("DOMContentLoaded", function() {
   cambiarPagina(paginaActual);
-  mostrarAsignaturas();
 
   // Conectar botones del menú a cambiarPagina
   document.querySelectorAll("nav button").forEach(function(btn) {

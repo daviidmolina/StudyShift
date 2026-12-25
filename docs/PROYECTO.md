@@ -102,6 +102,7 @@ No venían en el documento de visión ni en el backlog. Se pueden cambiar.
 | `js/datos.js` | Guardar, cargar y validar. No toca la pantalla |
 | `js/app.js` | El menú y la pantalla de asignaturas |
 | `js/actividades.js` | La pantalla de actividades |
+| `js/inicio.js` | La pantalla de inicio, con lo pendiente |
 | `pruebas.html`, `js/pruebas.js` | Pruebas de `datos.js`. No se modifican |
 
 ### Datos
