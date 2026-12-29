@@ -4,7 +4,7 @@
 
 Resumen del documento de visión y del backlog del proyecto.
 
-**Estado real: no hay nada programado.** El Sprint de la AEV2 era una simulación, así que PB-01, PB-02 y PB-03 están por hacer.
+**Estado (29/12/2026):** la primera versión está programada (PB-01, PB-02 y PB-03). El resto del backlog está por hacer.
 
 ## Qué problema resuelve
 
