@@ -2,6 +2,8 @@
 
 > Tu planificación académica adaptada al tiempo que realmente tienes.
 
+**Pruébala:** https://daviidmolina.github.io/StudyShift/
+
 ## Qué problema resuelve
 
 Quien estudia y trabaja tiene pocas horas y la información repartida entre el campus, el correo y el calendario. El objetivo de StudyShift es responder a tres preguntas: **qué hago primero, cuándo puedo hacerlo y si tengo horas suficientes**.
@@ -28,7 +30,7 @@ Quien estudia y trabaja tiene pocas horas y la información repartida entre el c
 
 ## Cómo abrirla
 
-Doble clic en `index.html`. Los datos se guardan en `localStorage` de ese navegador: si cierras y vuelves a abrir, siguen ahí. No se envía nada a internet.
+En la [web](https://daviidmolina.github.io/StudyShift/), o descarga el proyecto y haz doble clic en `index.html`. Los datos se guardan en `localStorage` de ese navegador: si cierras y vuelves a abrir, siguen ahí. No se envía nada a internet.
 
 ## Tecnología
 
