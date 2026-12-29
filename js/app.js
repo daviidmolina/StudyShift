@@ -1,5 +1,5 @@
 // Estado
-let paginaActual = "inicio";
+let paginaActual = "calendario";
 let idEnEdicion = null;
 
 // ---- Navegación ----
@@ -17,7 +17,9 @@ function cambiarPagina(nombre) {
   document.getElementById(nombre).classList.add("visible");
   document.querySelector('nav button[data-pagina="' + nombre + '"]').classList.add("activo");
 
-  if (nombre === "inicio") {
+  if (nombre === "calendario") {
+    mostrarCalendario();
+  } else if (nombre === "inicio") {
     mostrarInicio();
   } else if (nombre === "asignaturas") {
     mostrarAsignaturas();

@@ -104,6 +104,8 @@ No venían en el documento de visión ni en el backlog. Se pueden cambiar.
 | `js/calendario.js` | Leer un calendario `.ics`. De momento solo se usa en las pruebas |
 | `js/importar.js` | Convertir lo que lee la extensión en asignaturas y actividades |
 | `js/confirmar.js` | La pantalla «Campus», para elegir qué entregas se guardan |
+| `js/mes.js` | Calcular los días de cada mes del calendario |
+| `js/vista-calendario.js` | La pantalla «Calendario», la primera que se ve |
 | `extension/` | La extensión de Chrome que lee el campus |
 | `js/app.js` | El menú y la pantalla de asignaturas |
 | `js/actividades.js` | La pantalla de actividades |

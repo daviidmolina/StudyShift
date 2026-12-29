@@ -13,13 +13,20 @@ Quien estudia y trabaja tiene pocas horas y la información repartida entre el c
 - **Asignaturas:** crear, editar y eliminar asignaturas con nombre y color.
 - **Actividades:** crear, editar y eliminar actividades con asignatura, fecha de entrega, tipo, importancia, tiempo estimado y progreso.
 - **Campus:** importar las entregas del campus virtual (Moodle) con una extensión de Chrome, con su fecha, su enunciado y el tiempo estimado. Se elige qué guardar y no se duplica nada.
-- **Inicio:** lista de actividades pendientes ordenadas por fecha, con el tiempo que falta y un botón para marcarlas como terminadas.
+- **Calendario:** las entregas de cada mes en su día, con el color de su asignatura.
+- **Pendientes:** lista de actividades pendientes ordenadas por fecha, con el tiempo que falta y un botón para marcarlas como terminadas.
 
 ## Capturas
 
-### Inicio
+Las asignaturas y las entregas son inventadas.
 
-![Inicio](docs/capturas/inicio.png)
+### Calendario
+
+![Calendario](docs/capturas/calendario.png)
+
+### Pendientes
+
+![Pendientes](docs/capturas/inicio.png)
 
 ### Actividades
 
@@ -58,6 +65,8 @@ Abre `pruebas.html` para ejecutar el conjunto de pruebas.
 
 Todavía no están hechos.
 
-## Autor
+## Autoría
 
-daviidmolina
+StudyShift es una idea de [daviidmolina](https://github.com/daviidmolina), que dirige el proyecto: decide qué hace la aplicación, cómo se usa y qué se construye en cada paso, prueba cada versión con su propio día a día y ha participado en el código con arreglos hechos a mano.
+
+El código se ha escrito con ayuda de inteligencia artificial, siguiendo esas decisiones: la primera versión con un modelo local (Qwen) y, después, con Claude.

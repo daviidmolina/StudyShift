@@ -348,6 +348,33 @@ const pruebas = {
       iguales(["26/27 -1ABC-X-Biología", "26/27 -1ABC-X- Dibujo Técnico", "Inglés"].map(limpiarNombreAsignatura),
         ["Biología", "Dibujo Técnico", "Inglés"]);
     }
+  },
+
+  "Tarea 11": {
+    "Un mes empieza en lunes y termina en domingo": () => {
+      const dias = diasDelCalendario(2027, 0);
+      iguales([dias.length, dias[0].fecha, dias[34].fecha], [35, "2026-12-28", "2027-01-31"]);
+      iguales([dias[0].delMes, dias[4].fecha, dias[4].delMes], [false, "2027-01-01", true]);
+    },
+    "Dibuja solo las semanas que hacen falta": () => {
+      iguales([diasDelCalendario(2027, 1).length, diasDelCalendario(2026, 7).length], [28, 42]);
+    },
+    "Cuenta bien febrero en un año bisiesto": () => {
+      iguales(diasDelCalendario(2028, 1).filter(d => d.delMes).length, 29);
+    },
+    "No repite ni salta días al cambiar la hora": () => {
+      [2, 9].forEach(mes => {
+        const fechas = diasDelCalendario(2027, mes).map(d => d.fecha);
+        iguales(new Set(fechas).size, fechas.length);
+        iguales(diasDelCalendario(2027, mes).filter(d => d.delMes).length, 31);
+      });
+    },
+    "Da las actividades de un día, también las terminadas": () => {
+      const d = datosDeEjemplo();
+      iguales(actividadesDelDia(d, "2027-01-08").map(a => a.id), ["t2"]);
+      iguales(actividadesDelDia(d, "2026-12-01").map(a => a.id), ["t3"]);
+      iguales(actividadesDelDia(d, "2027-01-09"), []);
+    }
   }
 };
 

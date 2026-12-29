@@ -10,7 +10,8 @@
   <header>
     <h1>StudyShift</h1>
     <nav>
-      <button type="button" data-pagina="inicio">Inicio</button>
+      <button type="button" data-pagina="calendario">Calendario</button>
+      <button type="button" data-pagina="inicio">Pendientes</button>
       <button type="button" data-pagina="actividades">Actividades</button>
       <button type="button" data-pagina="asignaturas">Asignaturas</button>
       <button type="button" data-pagina="campus">Campus</button>
@@ -18,8 +19,25 @@
   </header>
 
   <main>
+    <section id="calendario" class="pagina">
+      <div class="barra-mes">
+        <h2 id="titulo-mes" aria-live="polite"></h2>
+        <button type="button" id="mes-anterior" aria-label="Mes anterior">‹</button>
+        <button type="button" id="mes-hoy">Hoy</button>
+        <button type="button" id="mes-siguiente" aria-label="Mes siguiente">›</button>
+      </div>
+      <div class="dias-semana" aria-hidden="true">
+        <span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span>
+      </div>
+      <div id="cuadricula"></div>
+
+      <h3 id="titulo-dia"></h3>
+      <div id="dia-vacio">No hay entregas este día.</div>
+      <ul id="lista-dia"></ul>
+    </section>
+
     <section id="inicio" class="pagina">
-      <h2>Inicio</h2>
+      <h2>Pendientes</h2>
 
       <div id="resumen-pendientes" class="tarjeta-resumen" style="display:none">
         <span id="minutos-total" class="minutos-total">0 min</span>
@@ -137,5 +155,7 @@
   <script src="js/actividades.js"></script>
   <script src="js/inicio.js"></script>
   <script src="js/confirmar.js"></script>
+  <script src="js/mes.js"></script>
+  <script src="js/vista-calendario.js"></script>
 </body>
 </html>
