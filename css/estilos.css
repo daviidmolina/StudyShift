@@ -463,3 +463,11 @@ form select {
   }
 }
 
+/* ---- Textos largos ---- */
+.pendiente-item span,
+.actividad-item span,
+.actividad-item .etiqueta-asignatura {
+  flex-shrink: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

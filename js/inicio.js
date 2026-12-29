@@ -120,6 +120,8 @@ function terminarActividad(id) {
   if (resultado.ok) {
     guardarDatos(datos);
     mostrarInicio();
+    const siguiente = document.querySelector(".btn-terminar") || document.getElementById("btn-ir-actividades");
+    siguiente.focus();
   }
 }
 
