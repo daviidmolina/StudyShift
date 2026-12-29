@@ -41,3 +41,43 @@ Tarjeta con el trabajo pendiente total y lista de actividades sin terminar: nomb
 ## Tarea 6. Repaso y publicación
 
 Probar con textos muy largos, sin datos, solo con el teclado y en el móvil. Escribir el `README.md` con capturas y publicar en GitHub Pages.
+
+# Importar el calendario del campus (PB-15)
+
+El usuario exporta el `.ics` del campus y lo suelta en la app. Los calendarios reales no se guardan en esta carpeta: las pruebas usan datos inventados.
+
+## Tarea 7. Leer el archivo
+
+Crear `js/calendario.js` con `leerCalendario(texto)`. Devuelve `{ ok: true, entregas }`, con `uid`, `nombre`, `curso`, `fechaEntrega` y `tipo` de cada una, o `{ ok: false, error }`. Sin pantalla.
+
+**Hecha cuando:** en `pruebas.html` el bloque «Tarea 7» sale entero en verde.
+
+Queda como alternativa a la extensión, por ejemplo para el móvil. De momento no se sigue por aquí.
+
+# Conectar con el campus (PB-13)
+
+Una extensión de Chrome, en la carpeta `extension`, lee el campus con la sesión del usuario y pasa las entregas a StudyShift. Solo lee: no entrega ni cambia nada. Los datos y documentos reales no se guardan en esta carpeta.
+
+## Tarea 8. Leer todas las asignaturas
+
+Cada asignatura se añade una sola vez. Un botón las actualiza todas y recoge de cada entrega la fecha de cierre, si está entregada, su PDF y el tiempo estimado. Si el PDF no dice el tiempo, propone 2 h para una AP y 3 h para una AEV, marcado como estimado.
+
+**Hecha cuando:** añado mis asignaturas, pulso «Actualizar todas» y las fechas, los PDF y los tiempos coinciden con el campus.
+
+## Tarea 9. Pasar las entregas a StudyShift
+
+Al abrir la web publicada en el mismo Chrome, `extension/puente.js` le deja las entregas en `localStorage` (clave `studyshift-campus`). `js/importar.js` las convierte en actividades. Al repetir no duplica, actualiza el nombre y la fecha si cambian en el campus, y respeta lo que el usuario haya corregido. Las entregadas no se importan; si ya estaban, pasan a terminadas.
+
+**Hecha cuando:** en `pruebas.html` el bloque «Tarea 9» sale entero en verde.
+
+## Tarea 10. Confirmar lo que entra
+
+Pantalla con lo nuevo y lo que ha cambiado, con una casilla por entrega. Las pasadas y las que no tienen fecha salen sin marcar; a estas últimas hay que ponerles una. Nada se guarda hasta confirmar.
+
+**Hecha cuando:** importo mis entregas, repito y no hay nada duplicado.
+
+# Más adelante
+
+- **Foros con fecha.** La extensión solo lee entregas. En el calendario hay foros que también vencen.
+- **Sección «Calendario» (PB-19).** Ver las entregas por mes dentro de StudyShift.
+- **Conexión directa con Moodle.** Solo si el centro la permite. Necesita un servidor.

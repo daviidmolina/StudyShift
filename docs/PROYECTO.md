@@ -64,6 +64,7 @@ No están en el backlog original. Se harán después de la primera versión.
 | PB-16 | Avisos a mano | Pegar el texto de un correo de un profesor y asociarlo a una asignatura o actividad |
 | PB-17 | Avisos con IA local | Un modelo en el propio PC propone asignatura, fecha y qué ha cambiado. No se guarda nada sin que el usuario lo confirme |
 | PB-18 | Avisos automáticos | Leer los avisos del centro que llegan por correo. Necesita servidor y permisos |
+| PB-19 | Calendario | Sección de StudyShift que muestra las entregas por mes. Pedida el 29/12/2026 |
 
 Los correos y calendarios reales no se guardan nunca en esta carpeta. Para pruebas y capturas se usan datos inventados.
 
@@ -100,6 +101,9 @@ No venían en el documento de visión ni en el backlog. Se pueden cambiar.
 | `index.html` | La página |
 | `css/estilos.css` | El aspecto |
 | `js/datos.js` | Guardar, cargar y validar. No toca la pantalla |
+| `js/calendario.js` | Leer un calendario `.ics`. De momento solo se usa en las pruebas |
+| `js/importar.js` | Convertir lo que lee la extensión en asignaturas y actividades |
+| `extension/` | La extensión de Chrome que lee el campus |
 | `js/app.js` | El menú y la pantalla de asignaturas |
 | `js/actividades.js` | La pantalla de actividades |
 | `js/inicio.js` | La pantalla de inicio, con lo pendiente |

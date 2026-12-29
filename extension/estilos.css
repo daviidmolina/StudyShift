@@ -1,0 +1,13 @@
+body { margin: 0; padding: 16px; font: 14px/1.5 system-ui, sans-serif; color: #1f2937; background: #fff; }
+body.ventana { width: 340px; }
+body.pagina { max-width: 720px; margin: 0 auto; padding: 32px 16px; }
+h1 { font-size: 20px; margin: 0 0 12px; }
+h2 { font-size: 16px; margin: 24px 0 8px; }
+button { padding: 8px 14px; border: 0; border-radius: 6px; background: #2563eb; color: #fff; font: inherit; cursor: pointer; }
+button:disabled { background: #6b7280; }
+button.quitar { padding: 4px 10px; background: #fff; color: #b91c1c; border: 1px solid #b91c1c; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { padding: 10px 0; border-top: 1px solid #e5e7eb; overflow-wrap: anywhere; }
+.ventana li { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.pagina li a.titulo { font-weight: 600; color: #1f2937; }
+.pagina li strong, .pagina li span, .pagina li a { display: block; }
