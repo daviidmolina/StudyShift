@@ -88,6 +88,9 @@ function mostrarInicio() {
     spanMinutos.textContent = formatearMinutos(minutosPendientes(act));
     li.appendChild(spanMinutos);
 
+    // Enlace al enunciado, si la actividad viene del campus
+    anadirEnlaceDocumento(li, act.campus);
+
     // Botón Terminada
     const btnTerminar = document.createElement("button");
     btnTerminar.type = "button";

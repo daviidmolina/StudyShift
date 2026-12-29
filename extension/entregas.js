@@ -168,6 +168,11 @@ async function copiarResumen() {
   aviso.textContent = "Resumen copiado. Pégalo en el chat.";
 }
 
+// Al abrirse, puente.js le deja las entregas recién leídas.
+document.getElementById("studyshift").addEventListener("click", function() {
+  chrome.tabs.create({ url: "https://daviidmolina.github.io/StudyShift/" });
+});
+
 document.getElementById("copiar").addEventListener("click", function() {
   copiarResumen().catch(function(error) { aviso.textContent = "No he podido copiarlo: " + error.message; });
 });

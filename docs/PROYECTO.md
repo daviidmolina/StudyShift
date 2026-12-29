@@ -103,6 +103,7 @@ No venían en el documento de visión ni en el backlog. Se pueden cambiar.
 | `js/datos.js` | Guardar, cargar y validar. No toca la pantalla |
 | `js/calendario.js` | Leer un calendario `.ics`. De momento solo se usa en las pruebas |
 | `js/importar.js` | Convertir lo que lee la extensión en asignaturas y actividades |
+| `js/confirmar.js` | La pantalla «Campus», para elegir qué entregas se guardan |
 | `extension/` | La extensión de Chrome que lee el campus |
 | `js/app.js` | El menú y la pantalla de asignaturas |
 | `js/actividades.js` | La pantalla de actividades |

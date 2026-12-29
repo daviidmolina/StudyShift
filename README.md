@@ -12,6 +12,7 @@ Quien estudia y trabaja tiene pocas horas y la información repartida entre el c
 
 - **Asignaturas:** crear, editar y eliminar asignaturas con nombre y color.
 - **Actividades:** crear, editar y eliminar actividades con asignatura, fecha de entrega, tipo, importancia, tiempo estimado y progreso.
+- **Campus:** importar las entregas del campus virtual (Moodle) con una extensión de Chrome, con su fecha, su enunciado y el tiempo estimado. Se elige qué guardar y no se duplica nada.
 - **Inicio:** lista de actividades pendientes ordenadas por fecha, con el tiempo que falta y un botón para marcarlas como terminadas.
 
 ## Capturas
@@ -30,15 +31,24 @@ Quien estudia y trabaja tiene pocas horas y la información repartida entre el c
 
 ## Cómo abrirla
 
-En la [web](https://daviidmolina.github.io/StudyShift/), o descarga el proyecto y haz doble clic en `index.html`. Los datos se guardan en `localStorage` de ese navegador: si cierras y vuelves a abrir, siguen ahí. No se envía nada a internet.
+En la [web](https://daviidmolina.github.io/StudyShift/), o descarga el proyecto y haz doble clic en `index.html`. Los datos se guardan en `localStorage` de ese navegador: si cierras y vuelves a abrir, siguen ahí. StudyShift no los envía a ningún sitio.
+
+### La extensión
+
+1. En `chrome://extensions`, activa el **Modo de desarrollador** y carga la carpeta `extension`.
+2. Abre cada asignatura en el campus y añádela desde el icono de la extensión.
+3. En **Ver mis entregas**, pulsa **Actualizar todas** y después **Abrir StudyShift**.
+4. En la pantalla **Campus**, elige qué entregas quieres guardar.
+
+Usa la sesión que ya tienes abierta y solo lee.
 
 ## Tecnología
 
-HTML, CSS y JavaScript, sin librerías ni servidores. Los datos se guardan con `localStorage`.
+HTML, CSS y JavaScript, sin servidores. La web no usa librerías; la extensión usa pdf.js para leer los PDF. Los datos se guardan con `localStorage`.
 
 ## Pruebas
 
-Abre `pruebas.html` para ejecutar el conjunto de pruebas de `js/datos.js`.
+Abre `pruebas.html` para ejecutar el conjunto de pruebas.
 
 ## Próximos pasos
 

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "StudyShift para el campus",
-  "version": "0.6",
+  "version": "0.7",
   "description": "Lee tus asignaturas del campus y une cada entrega con su PDF.",
   "permissions": ["storage"],
   "host_permissions": ["https://www.floridaoberta.com/*"],

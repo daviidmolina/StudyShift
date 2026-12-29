@@ -25,6 +25,10 @@ function cambiarPagina(nombre) {
     cargarDesplegableAsignaturas();
     mostrarAvisoSinAsignaturas();
     mostrarActividades();limpiarFormulario();
+  } else if (nombre === "campus") {
+    document.getElementById("resultado-campus").textContent = "";
+    document.getElementById("error-campus").textContent = "";
+    mostrarCampus();
   }
 }
 

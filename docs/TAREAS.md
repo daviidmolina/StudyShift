@@ -76,8 +76,17 @@ Pantalla con lo nuevo y lo que ha cambiado, con una casilla por entrega. Las pas
 
 **Hecha cuando:** importo mis entregas, repito y no hay nada duplicado.
 
+# El calendario, centro de la app (PB-19)
+
+Decidido el 29/12/2026: trabajar sobre un calendario, como el del campus, e ir sumándole funciones. Va antes que la disponibilidad (PB-04), que después se dibujará encima.
+
+## Tarea 11. Calendario por meses
+
+Es la primera pantalla que se abre. Cada día enseña sus entregas con el color de la asignatura. Al pulsar un día salen debajo sus entregas, con el enunciado, el tiempo que falta y el botón «Terminada». Se puede cambiar de mes y volver a hoy. En el móvil, cada entrega es una raya de color. La pantalla «Inicio» pasa a llamarse «Pendientes».
+
+**Hecha cuando:** en `pruebas.html` el bloque «Tarea 11» sale entero en verde y mis entregas importadas aparecen en su día.
+
 # Más adelante
 
 - **Foros con fecha.** La extensión solo lee entregas. En el calendario hay foros que también vencen.
-- **Sección «Calendario» (PB-19).** Ver las entregas por mes dentro de StudyShift.
 - **Conexión directa con Moodle.** Solo si el centro la permite. Necesita un servidor.
